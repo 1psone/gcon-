@@ -1,0 +1,114 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080510">
+    <title>DELPS | Main</title>
+    <link rel="stylesheet" href="{% static 'loja/css/estilo.css' %}">
+</head>
+<body>
+    <header class="topbar">
+        <a class="logo" href="#" aria-label="DELPS - página inicial">
+            <img src="{% static 'loja/img/logo.png' %}" alt="DELPS"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="logo-fallback"><span></span></span>
+        </a>
+
+        <form class="search" action="#" method="get" role="search">
+            <label class="sr-only" for="pesquisa">Procure seu produto</label>
+            <input type="search" name="pesquisa" id="pesquisa" placeholder="Procure seu produto.">
+            <button type="submit" aria-label="Pesquisar">⌕</button>
+        </form>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a class="nav-button" href="#categorias">Categorias <span>⌄</span></a>
+            <a class="nav-button offers" href="#ofertas"><span class="flame">♨</span> Ofertas</a>
+            <a class="nav-button login" href="{% url 'login' %}">♟ <span>Entrar</span></a>
+            <a class="cart" href="#" aria-label="Carrinho de compras">🛒<span class="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="ofertas" aria-label="Oferta em destaque">
+            <div class="hero-pattern" aria-hidden="true">♥　♠　✦　♣　♥　✧</div>
+  
+             <div class="hero-copy">
+                <p class="eyebrow">QUEIMA DE ESTOQUE - ULTIMAS 100 UNIDADES</p>
+                <h1>TEMPO<br><span>LIMITADO!</span></h1>
+                <div class="discount">Até <strong>40% OFF</strong></div>
+                <p class="hero-note">♥ &nbsp; NÃO PERCA ESSA CHANCE! &nbsp; ♥</p>
+                <a class="cta" href="#categorias">APROVEITAR OFERTAS <span>→</span></a>
+            </div>
+            <div class="hero-character">
+                <img src="{% static 'loja/img/banner-personagem.png' %}"
+                     alt="Pelúcia de personagem em destaque"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                <div class="character-fallback" aria-hidden="true"><img src="{% static 'loja/img/jevil.png' %}" alt="Personagem da DELPS"></div>
+            </div>
+            <a class="slide-arrow previous" href="#ofertas" aria-label="Banner anterior">‹</a>
+            <a class="slide-arrow next" href="#ofertas" aria-label="Próximo banner">›</a>
+            <div class="slide-dots" aria-label="Banner 1 de 4">
+                <span class="active"></span><span></span><span></span><span></span>
+            </div>
+        </section>
+
+        <section class="categories" id="categorias">
+            <div class="section-heading">
+                <h2><span>♥</span> Categorias em destaque</h2>
+                <div class="heading-line"></div>
+                <a href="#">Ver todas <span>➜</span></a>
+            </div>
+
+            <div class="category-grid">
+                <a class="category-card" href="#">
+                    <div class="category-art plush-art">
+                        <img src="{% static 'loja/img/iconpelucias.png' %}" alt="Pelúcias da DELPS"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <span class="art-emoji"></span>
+                    </div>
+                    <span class="category-name">Pelúcias <b>›</b></span>
+                </a>
+                <a class="category-card" href="#">
+                    <div class="category-art clothes-art">
+                        <img src="{% static 'loja/img/iconcamisetas.png' %}" alt="Camisetas da DELPS"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <span class="art-emoji"></span>
+                    </div>
+                    <span class="category-name">Roupas <b>›</b></span>
+                </a>
+                <a class="category-card" href="#">
+                    <div class="category-art accessories-art">
+                        <img src="{% static 'loja/img/iconacessorios.png' %}" alt="Acessório da DELPS"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <span class="art-emoji"></span>
+                    </div>
+                    <span class="category-name">Acessórios <b>›</b></span>
+                </a>
+                <a class="category-card" href="#">
+                    <div class="category-art collectibles-art">
+                        <img src="{% static 'loja/img/iconcolecionavel.png' %}" alt="Chaveiro da DELPS"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <span class="art-emoji"></span>
+                    </div>
+                    <span class="category-name">Colecionáveis <b>›</b></span>
+                </a>
+                <a class="category-card" href="#">
+                    <div class="category-art decor-art">
+                        <img src="{% static 'loja/img/icondecoracao.png' %}" alt="Poster da DELPS"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                        <span class="art-emoji">🌸</span>
+                    </div>
+                    <span class="category-name">Decoração <b>›</b></span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span></span>
+        <p> </p>
+    </footer>
+</body>
+</html>

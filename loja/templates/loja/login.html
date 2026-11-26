@@ -1,0 +1,78 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'loja/css/estilo.css' %}">
+    <title>Login | DELPS</title>
+</head>
+<body class="login-page">
+
+<header class="login-top">
+    <a href="/" class="login-brand">DELPS</a>
+    <span>~ Compras, compras!</span>
+    <a href="/" class="login-home">VOLTAR À LOJA ↗</a>
+</header>
+
+<main class="login-scene">
+
+    <section class="login-character">
+        <div class="character-label">✦ UM CONVITE ESPECIAL ✦</div>
+        <img src="{% static 'loja/img/jevil.png' %}"
+             alt="Jevil">
+
+        <h2>HEE HEE!</h2>
+        <p>ENTRE, ENTRE! A DIVERSÃO ESTÁ SÓ COMEÇANDO!</p>
+        <div class="character-symbols">♠ ♥ ♣ ♦</div>
+    </section>
+
+    <section class="login-form-area">
+        <div class="form-content">
+
+            <p class="form-eyebrow">✦ ACESSO AO UNIVERSO DELPS</p>
+
+            <h1>ENTRE NO<br>SEU MUNDO!</h1>
+
+            <p class="form-intro">
+                Que bom ter você de volta!
+                Faça login para continuar explorando.
+            </p>
+
+            <form method="POST">
+                {% csrf_token %}
+
+                <label for="usuario">SEU USUÁRIO</label>
+                <input type="text" id="usuario"
+                       name="usuario"
+                       placeholder="Digite seu usuário"
+                       required>
+
+                <label for="senha">SUA SENHA</label>
+                <input type="password" id="senha"
+                       name="senha"
+                       placeholder="Digite sua senha"
+                       required>
+
+                <button type="submit">
+                    ENTRAR NO UNIVERSO <span>➜</span>
+                </button>
+            </form>
+
+            <p class="signup">
+                Ainda não tem conta?
+                <a href="#">Cadastre-se!</a>
+            </p>
+
+            <div class="form-footer">
+                ♡ FEITO COM MAGIA E UM POUCO DE CAOS ♡
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>
